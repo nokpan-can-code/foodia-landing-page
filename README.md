@@ -13,13 +13,13 @@ A modern, responsive landing page for Foodia — your ultimate food discovery an
     HTML5
     CSS3
     JavaScript
-    [Add any frameworks/libraries you used, e.g., Bootstrap, Tailwind CSS, React, etc.]
+    Tailwind CSS
 
 🚀 Getting Started
 Prerequisites
 
     A modern web browser
-    [Any other requirements, e.g., Node.js if applicable]
+    Vs code or any prefered IDE
 
 Installation
 
